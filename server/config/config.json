@@ -1,0 +1,23 @@
+{
+  "development": {
+  "username": "root",
+  "password": "",
+  "database": "industrix_db", 
+  "host": "127.0.0.1",
+  "dialect": "mysql"
+},
+  "test": {
+    "username": "postgres",
+    "password": "admin",
+    "database": "industrix_todo_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "postgres",
+    "password": "admin",
+    "database": "industrix_todo_prod",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+}
